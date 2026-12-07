@@ -1,0 +1,5 @@
+c_home/
+__pycache__/
+logs_servers*.txt
+run_output.txt
+logs/last_error_*

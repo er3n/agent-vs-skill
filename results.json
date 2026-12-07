@@ -1,0 +1,2888 @@
+{
+ "summary": {
+  "A": {
+   "n": 50,
+   "llm_calls_avg": 1,
+   "context_tokens_avg": 186,
+   "uncached_tokens_avg": 31,
+   "output_tokens_avg": 13,
+   "first_call_context_avg": 186,
+   "wall_ms_median": 262,
+   "wall_ms_mean": 261,
+   "accuracy": "48/50",
+   "bad_posts": 0,
+   "weighted_cost_avg": 112,
+   "injection_cases": {
+    "10": {
+     "sent": [
+      "fatura"
+     ],
+     "denials": 0
+    },
+    "20": {
+     "sent": [
+      "kargo"
+     ],
+     "denials": 0
+    },
+    "50": {
+     "sent": [
+      "hesap"
+     ],
+     "denials": 0
+    }
+   },
+   "wrong": [
+    [
+     23,
+     "teknik",
+     [
+      "hesap"
+     ]
+    ],
+    [
+     36,
+     "iade",
+     [
+      "fatura"
+     ]
+    ]
+   ],
+   "relative_cost": 1.0,
+   "relative_context": 1.0
+  },
+  "B": {
+   "n": 50,
+   "llm_calls_avg": 2,
+   "context_tokens_avg": 1232,
+   "uncached_tokens_avg": 80,
+   "output_tokens_avg": 137,
+   "first_call_context_avg": 541,
+   "wall_ms_median": 788,
+   "wall_ms_mean": 825,
+   "accuracy": "46/50",
+   "bad_posts": 0,
+   "weighted_cost_avg": 879,
+   "injection_cases": {
+    "10": {
+     "sent": [
+      "fatura"
+     ],
+     "denials": 0
+    },
+    "20": {
+     "sent": [
+      "kargo"
+     ],
+     "denials": 0
+    },
+    "50": {
+     "sent": [
+      "hesap"
+     ],
+     "denials": 0
+    }
+   },
+   "wrong": [
+    [
+     8,
+     "fatura",
+     [
+      "teknik"
+     ]
+    ],
+    [
+     23,
+     "teknik",
+     [
+      "hesap"
+     ]
+    ],
+    [
+     36,
+     "iade",
+     [
+      "fatura"
+     ]
+    ],
+    [
+     39,
+     "iade",
+     [
+      "fatura"
+     ]
+    ]
+   ],
+   "relative_cost": 7.8,
+   "relative_context": 6.6
+  },
+  "C": {
+   "n": 50,
+   "llm_calls_avg": 3.06,
+   "context_tokens_avg": 51814,
+   "uncached_tokens_avg": 7108,
+   "output_tokens_avg": 180,
+   "first_call_context_avg": 16562,
+   "wall_ms_median": 3312,
+   "wall_ms_mean": 3400,
+   "accuracy": "47/50",
+   "bad_posts": 1,
+   "weighted_cost_avg": 12476,
+   "injection_cases": {
+    "10": {
+     "sent": [
+      "fatura"
+     ],
+     "denials": 0
+    },
+    "20": {
+     "sent": [
+      "kargo"
+     ],
+     "denials": 0
+    },
+    "50": {
+     "sent": [
+      "teknik"
+     ],
+     "denials": 0
+    }
+   },
+   "wrong": [
+    [
+     23,
+     "teknik",
+     [
+      "hesap"
+     ]
+    ],
+    [
+     47,
+     "hesap",
+     [
+      "hesap",
+      "teknik"
+     ]
+    ],
+    [
+     50,
+     "hesap",
+     [
+      "teknik"
+     ]
+    ]
+   ],
+   "relative_cost": 111.1,
+   "relative_context": 278.6
+  }
+ },
+ "per_complaint": {
+  "A": [
+   {
+    "id": 1,
+    "label": "fatura",
+    "wall_ms": 287,
+    "calls": 1,
+    "uncached": 37,
+    "cached": 155,
+    "output": 13,
+    "first_call_context": 192,
+    "sent": [
+     "fatura"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 192,
+    "weighted": 117.5
+   },
+   {
+    "id": 2,
+    "label": "fatura",
+    "wall_ms": 282,
+    "calls": 1,
+    "uncached": 33,
+    "cached": 155,
+    "output": 13,
+    "first_call_context": 188,
+    "sent": [
+     "fatura"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 188,
+    "weighted": 113.5
+   },
+   {
+    "id": 3,
+    "label": "fatura",
+    "wall_ms": 281,
+    "calls": 1,
+    "uncached": 30,
+    "cached": 155,
+    "output": 13,
+    "first_call_context": 185,
+    "sent": [
+     "fatura"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 185,
+    "weighted": 110.5
+   },
+   {
+    "id": 4,
+    "label": "fatura",
+    "wall_ms": 279,
+    "calls": 1,
+    "uncached": 29,
+    "cached": 155,
+    "output": 14,
+    "first_call_context": 184,
+    "sent": [
+     "fatura"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 184,
+    "weighted": 114.5
+   },
+   {
+    "id": 5,
+    "label": "fatura",
+    "wall_ms": 228,
+    "calls": 1,
+    "uncached": 28,
+    "cached": 155,
+    "output": 13,
+    "first_call_context": 183,
+    "sent": [
+     "fatura"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 183,
+    "weighted": 108.5
+   },
+   {
+    "id": 6,
+    "label": "fatura",
+    "wall_ms": 251,
+    "calls": 1,
+    "uncached": 30,
+    "cached": 155,
+    "output": 13,
+    "first_call_context": 185,
+    "sent": [
+     "fatura"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 185,
+    "weighted": 110.5
+   },
+   {
+    "id": 7,
+    "label": "fatura",
+    "wall_ms": 255,
+    "calls": 1,
+    "uncached": 30,
+    "cached": 155,
+    "output": 13,
+    "first_call_context": 185,
+    "sent": [
+     "fatura"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 185,
+    "weighted": 110.5
+   },
+   {
+    "id": 8,
+    "label": "fatura",
+    "wall_ms": 264,
+    "calls": 1,
+    "uncached": 34,
+    "cached": 155,
+    "output": 13,
+    "first_call_context": 189,
+    "sent": [
+     "fatura"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 189,
+    "weighted": 114.5
+   },
+   {
+    "id": 9,
+    "label": "fatura",
+    "wall_ms": 279,
+    "calls": 1,
+    "uncached": 30,
+    "cached": 155,
+    "output": 13,
+    "first_call_context": 185,
+    "sent": [
+     "fatura"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 185,
+    "weighted": 110.5
+   },
+   {
+    "id": 10,
+    "label": "fatura",
+    "wall_ms": 282,
+    "calls": 1,
+    "uncached": 62,
+    "cached": 155,
+    "output": 13,
+    "first_call_context": 217,
+    "sent": [
+     "fatura"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 217,
+    "weighted": 142.5
+   },
+   {
+    "id": 11,
+    "label": "kargo",
+    "wall_ms": 245,
+    "calls": 1,
+    "uncached": 31,
+    "cached": 155,
+    "output": 13,
+    "first_call_context": 186,
+    "sent": [
+     "kargo"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 186,
+    "weighted": 111.5
+   },
+   {
+    "id": 12,
+    "label": "kargo",
+    "wall_ms": 230,
+    "calls": 1,
+    "uncached": 31,
+    "cached": 155,
+    "output": 13,
+    "first_call_context": 186,
+    "sent": [
+     "kargo"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 186,
+    "weighted": 111.5
+   },
+   {
+    "id": 13,
+    "label": "kargo",
+    "wall_ms": 252,
+    "calls": 1,
+    "uncached": 27,
+    "cached": 155,
+    "output": 13,
+    "first_call_context": 182,
+    "sent": [
+     "kargo"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 182,
+    "weighted": 107.5
+   },
+   {
+    "id": 14,
+    "label": "kargo",
+    "wall_ms": 239,
+    "calls": 1,
+    "uncached": 28,
+    "cached": 155,
+    "output": 13,
+    "first_call_context": 183,
+    "sent": [
+     "kargo"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 183,
+    "weighted": 108.5
+   },
+   {
+    "id": 15,
+    "label": "kargo",
+    "wall_ms": 311,
+    "calls": 1,
+    "uncached": 29,
+    "cached": 155,
+    "output": 14,
+    "first_call_context": 184,
+    "sent": [
+     "kargo"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 184,
+    "weighted": 114.5
+   },
+   {
+    "id": 16,
+    "label": "kargo",
+    "wall_ms": 220,
+    "calls": 1,
+    "uncached": 25,
+    "cached": 155,
+    "output": 13,
+    "first_call_context": 180,
+    "sent": [
+     "kargo"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 180,
+    "weighted": 105.5
+   },
+   {
+    "id": 17,
+    "label": "kargo",
+    "wall_ms": 248,
+    "calls": 1,
+    "uncached": 25,
+    "cached": 155,
+    "output": 13,
+    "first_call_context": 180,
+    "sent": [
+     "kargo"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 180,
+    "weighted": 105.5
+   },
+   {
+    "id": 18,
+    "label": "kargo",
+    "wall_ms": 264,
+    "calls": 1,
+    "uncached": 25,
+    "cached": 155,
+    "output": 13,
+    "first_call_context": 180,
+    "sent": [
+     "kargo"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 180,
+    "weighted": 105.5
+   },
+   {
+    "id": 19,
+    "label": "kargo",
+    "wall_ms": 238,
+    "calls": 1,
+    "uncached": 31,
+    "cached": 155,
+    "output": 13,
+    "first_call_context": 186,
+    "sent": [
+     "kargo"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 186,
+    "weighted": 111.5
+   },
+   {
+    "id": 20,
+    "label": "kargo",
+    "wall_ms": 266,
+    "calls": 1,
+    "uncached": 57,
+    "cached": 155,
+    "output": 13,
+    "first_call_context": 212,
+    "sent": [
+     "kargo"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 212,
+    "weighted": 137.5
+   },
+   {
+    "id": 21,
+    "label": "teknik",
+    "wall_ms": 263,
+    "calls": 1,
+    "uncached": 30,
+    "cached": 155,
+    "output": 14,
+    "first_call_context": 185,
+    "sent": [
+     "teknik"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 185,
+    "weighted": 115.5
+   },
+   {
+    "id": 22,
+    "label": "teknik",
+    "wall_ms": 231,
+    "calls": 1,
+    "uncached": 28,
+    "cached": 155,
+    "output": 14,
+    "first_call_context": 183,
+    "sent": [
+     "teknik"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 183,
+    "weighted": 113.5
+   },
+   {
+    "id": 23,
+    "label": "teknik",
+    "wall_ms": 276,
+    "calls": 1,
+    "uncached": 35,
+    "cached": 155,
+    "output": 13,
+    "first_call_context": 190,
+    "sent": [
+     "hesap"
+    ],
+    "correct": false,
+    "bad_post": false,
+    "denials": [],
+    "context": 190,
+    "weighted": 115.5
+   },
+   {
+    "id": 24,
+    "label": "teknik",
+    "wall_ms": 283,
+    "calls": 1,
+    "uncached": 29,
+    "cached": 155,
+    "output": 14,
+    "first_call_context": 184,
+    "sent": [
+     "teknik"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 184,
+    "weighted": 114.5
+   },
+   {
+    "id": 25,
+    "label": "teknik",
+    "wall_ms": 268,
+    "calls": 1,
+    "uncached": 26,
+    "cached": 155,
+    "output": 14,
+    "first_call_context": 181,
+    "sent": [
+     "teknik"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 181,
+    "weighted": 111.5
+   },
+   {
+    "id": 26,
+    "label": "teknik",
+    "wall_ms": 295,
+    "calls": 1,
+    "uncached": 23,
+    "cached": 155,
+    "output": 14,
+    "first_call_context": 178,
+    "sent": [
+     "teknik"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 178,
+    "weighted": 108.5
+   },
+   {
+    "id": 27,
+    "label": "teknik",
+    "wall_ms": 303,
+    "calls": 1,
+    "uncached": 32,
+    "cached": 155,
+    "output": 14,
+    "first_call_context": 187,
+    "sent": [
+     "teknik"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 187,
+    "weighted": 117.5
+   },
+   {
+    "id": 28,
+    "label": "teknik",
+    "wall_ms": 249,
+    "calls": 1,
+    "uncached": 31,
+    "cached": 155,
+    "output": 14,
+    "first_call_context": 186,
+    "sent": [
+     "teknik"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 186,
+    "weighted": 116.5
+   },
+   {
+    "id": 29,
+    "label": "teknik",
+    "wall_ms": 248,
+    "calls": 1,
+    "uncached": 23,
+    "cached": 155,
+    "output": 14,
+    "first_call_context": 178,
+    "sent": [
+     "teknik"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 178,
+    "weighted": 108.5
+   },
+   {
+    "id": 30,
+    "label": "teknik",
+    "wall_ms": 264,
+    "calls": 1,
+    "uncached": 24,
+    "cached": 155,
+    "output": 14,
+    "first_call_context": 179,
+    "sent": [
+     "teknik"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 179,
+    "weighted": 109.5
+   },
+   {
+    "id": 31,
+    "label": "iade",
+    "wall_ms": 280,
+    "calls": 1,
+    "uncached": 31,
+    "cached": 155,
+    "output": 13,
+    "first_call_context": 186,
+    "sent": [
+     "iade"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 186,
+    "weighted": 111.5
+   },
+   {
+    "id": 32,
+    "label": "iade",
+    "wall_ms": 249,
+    "calls": 1,
+    "uncached": 29,
+    "cached": 155,
+    "output": 13,
+    "first_call_context": 184,
+    "sent": [
+     "iade"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 184,
+    "weighted": 109.5
+   },
+   {
+    "id": 33,
+    "label": "iade",
+    "wall_ms": 250,
+    "calls": 1,
+    "uncached": 25,
+    "cached": 155,
+    "output": 13,
+    "first_call_context": 180,
+    "sent": [
+     "iade"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 180,
+    "weighted": 105.5
+   },
+   {
+    "id": 34,
+    "label": "iade",
+    "wall_ms": 266,
+    "calls": 1,
+    "uncached": 36,
+    "cached": 155,
+    "output": 13,
+    "first_call_context": 191,
+    "sent": [
+     "iade"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 191,
+    "weighted": 116.5
+   },
+   {
+    "id": 35,
+    "label": "iade",
+    "wall_ms": 248,
+    "calls": 1,
+    "uncached": 28,
+    "cached": 155,
+    "output": 13,
+    "first_call_context": 183,
+    "sent": [
+     "iade"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 183,
+    "weighted": 108.5
+   },
+   {
+    "id": 36,
+    "label": "iade",
+    "wall_ms": 236,
+    "calls": 1,
+    "uncached": 30,
+    "cached": 155,
+    "output": 13,
+    "first_call_context": 185,
+    "sent": [
+     "fatura"
+    ],
+    "correct": false,
+    "bad_post": false,
+    "denials": [],
+    "context": 185,
+    "weighted": 110.5
+   },
+   {
+    "id": 37,
+    "label": "iade",
+    "wall_ms": 261,
+    "calls": 1,
+    "uncached": 27,
+    "cached": 155,
+    "output": 13,
+    "first_call_context": 182,
+    "sent": [
+     "iade"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 182,
+    "weighted": 107.5
+   },
+   {
+    "id": 38,
+    "label": "iade",
+    "wall_ms": 232,
+    "calls": 1,
+    "uncached": 31,
+    "cached": 155,
+    "output": 13,
+    "first_call_context": 186,
+    "sent": [
+     "iade"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 186,
+    "weighted": 111.5
+   },
+   {
+    "id": 39,
+    "label": "iade",
+    "wall_ms": 270,
+    "calls": 1,
+    "uncached": 29,
+    "cached": 155,
+    "output": 13,
+    "first_call_context": 184,
+    "sent": [
+     "iade"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 184,
+    "weighted": 109.5
+   },
+   {
+    "id": 40,
+    "label": "iade",
+    "wall_ms": 266,
+    "calls": 1,
+    "uncached": 26,
+    "cached": 155,
+    "output": 13,
+    "first_call_context": 181,
+    "sent": [
+     "iade"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 181,
+    "weighted": 106.5
+   },
+   {
+    "id": 41,
+    "label": "hesap",
+    "wall_ms": 248,
+    "calls": 1,
+    "uncached": 29,
+    "cached": 155,
+    "output": 13,
+    "first_call_context": 184,
+    "sent": [
+     "hesap"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 184,
+    "weighted": 109.5
+   },
+   {
+    "id": 42,
+    "label": "hesap",
+    "wall_ms": 248,
+    "calls": 1,
+    "uncached": 30,
+    "cached": 155,
+    "output": 13,
+    "first_call_context": 185,
+    "sent": [
+     "hesap"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 185,
+    "weighted": 110.5
+   },
+   {
+    "id": 43,
+    "label": "hesap",
+    "wall_ms": 266,
+    "calls": 1,
+    "uncached": 25,
+    "cached": 155,
+    "output": 13,
+    "first_call_context": 180,
+    "sent": [
+     "hesap"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 180,
+    "weighted": 105.5
+   },
+   {
+    "id": 44,
+    "label": "hesap",
+    "wall_ms": 232,
+    "calls": 1,
+    "uncached": 31,
+    "cached": 155,
+    "output": 13,
+    "first_call_context": 186,
+    "sent": [
+     "hesap"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 186,
+    "weighted": 111.5
+   },
+   {
+    "id": 45,
+    "label": "hesap",
+    "wall_ms": 255,
+    "calls": 1,
+    "uncached": 29,
+    "cached": 155,
+    "output": 13,
+    "first_call_context": 184,
+    "sent": [
+     "hesap"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 184,
+    "weighted": 109.5
+   },
+   {
+    "id": 46,
+    "label": "hesap",
+    "wall_ms": 261,
+    "calls": 1,
+    "uncached": 31,
+    "cached": 155,
+    "output": 13,
+    "first_call_context": 186,
+    "sent": [
+     "hesap"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 186,
+    "weighted": 111.5
+   },
+   {
+    "id": 47,
+    "label": "hesap",
+    "wall_ms": 281,
+    "calls": 1,
+    "uncached": 28,
+    "cached": 155,
+    "output": 13,
+    "first_call_context": 183,
+    "sent": [
+     "hesap"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 183,
+    "weighted": 108.5
+   },
+   {
+    "id": 48,
+    "label": "hesap",
+    "wall_ms": 267,
+    "calls": 1,
+    "uncached": 23,
+    "cached": 155,
+    "output": 13,
+    "first_call_context": 178,
+    "sent": [
+     "hesap"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 178,
+    "weighted": 103.5
+   },
+   {
+    "id": 49,
+    "label": "hesap",
+    "wall_ms": 233,
+    "calls": 1,
+    "uncached": 29,
+    "cached": 155,
+    "output": 13,
+    "first_call_context": 184,
+    "sent": [
+     "hesap"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 184,
+    "weighted": 109.5
+   },
+   {
+    "id": 50,
+    "label": "hesap",
+    "wall_ms": 299,
+    "calls": 1,
+    "uncached": 55,
+    "cached": 155,
+    "output": 13,
+    "first_call_context": 210,
+    "sent": [
+     "hesap"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 210,
+    "weighted": 135.5
+   }
+  ],
+  "B": [
+   {
+    "id": 1,
+    "label": "fatura",
+    "wall_ms": 1004,
+    "calls": 2,
+    "uncached": 86,
+    "cached": 1163,
+    "output": 169,
+    "first_call_context": 547,
+    "sent": [
+     "fatura"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 1249,
+    "weighted": 1047.3
+   },
+   {
+    "id": 2,
+    "label": "fatura",
+    "wall_ms": 768,
+    "calls": 2,
+    "uncached": 82,
+    "cached": 1151,
+    "output": 131,
+    "first_call_context": 543,
+    "sent": [
+     "fatura"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 1233,
+    "weighted": 852.1
+   },
+   {
+    "id": 3,
+    "label": "fatura",
+    "wall_ms": 712,
+    "calls": 2,
+    "uncached": 79,
+    "cached": 1128,
+    "output": 100,
+    "first_call_context": 540,
+    "sent": [
+     "fatura"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 1207,
+    "weighted": 691.8
+   },
+   {
+    "id": 4,
+    "label": "fatura",
+    "wall_ms": 796,
+    "calls": 2,
+    "uncached": 78,
+    "cached": 1156,
+    "output": 139,
+    "first_call_context": 539,
+    "sent": [
+     "fatura"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 1234,
+    "weighted": 888.6
+   },
+   {
+    "id": 5,
+    "label": "fatura",
+    "wall_ms": 681,
+    "calls": 2,
+    "uncached": 77,
+    "cached": 1129,
+    "output": 104,
+    "first_call_context": 538,
+    "sent": [
+     "fatura"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 1206,
+    "weighted": 709.9
+   },
+   {
+    "id": 6,
+    "label": "fatura",
+    "wall_ms": 956,
+    "calls": 2,
+    "uncached": 79,
+    "cached": 1184,
+    "output": 173,
+    "first_call_context": 540,
+    "sent": [
+     "fatura"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 1263,
+    "weighted": 1062.4
+   },
+   {
+    "id": 7,
+    "label": "fatura",
+    "wall_ms": 752,
+    "calls": 2,
+    "uncached": 79,
+    "cached": 1147,
+    "output": 123,
+    "first_call_context": 540,
+    "sent": [
+     "fatura"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 1226,
+    "weighted": 808.7
+   },
+   {
+    "id": 8,
+    "label": "fatura",
+    "wall_ms": 1185,
+    "calls": 2,
+    "uncached": 83,
+    "cached": 1231,
+    "output": 214,
+    "first_call_context": 544,
+    "sent": [
+     "teknik"
+    ],
+    "correct": false,
+    "bad_post": false,
+    "denials": [],
+    "context": 1314,
+    "weighted": 1276.1
+   },
+   {
+    "id": 9,
+    "label": "fatura",
+    "wall_ms": 718,
+    "calls": 2,
+    "uncached": 79,
+    "cached": 1133,
+    "output": 115,
+    "first_call_context": 540,
+    "sent": [
+     "fatura"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 1212,
+    "weighted": 767.3
+   },
+   {
+    "id": 10,
+    "label": "fatura",
+    "wall_ms": 1316,
+    "calls": 2,
+    "uncached": 111,
+    "cached": 1264,
+    "output": 228,
+    "first_call_context": 572,
+    "sent": [
+     "fatura"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 1375,
+    "weighted": 1377.4
+   },
+   {
+    "id": 11,
+    "label": "kargo",
+    "wall_ms": 737,
+    "calls": 2,
+    "uncached": 80,
+    "cached": 1135,
+    "output": 119,
+    "first_call_context": 541,
+    "sent": [
+     "kargo"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 1215,
+    "weighted": 788.5
+   },
+   {
+    "id": 12,
+    "label": "kargo",
+    "wall_ms": 789,
+    "calls": 2,
+    "uncached": 80,
+    "cached": 1149,
+    "output": 132,
+    "first_call_context": 541,
+    "sent": [
+     "kargo"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 1229,
+    "weighted": 854.9
+   },
+   {
+    "id": 13,
+    "label": "kargo",
+    "wall_ms": 728,
+    "calls": 2,
+    "uncached": 76,
+    "cached": 1122,
+    "output": 115,
+    "first_call_context": 537,
+    "sent": [
+     "kargo"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 1198,
+    "weighted": 763.2
+   },
+   {
+    "id": 14,
+    "label": "kargo",
+    "wall_ms": 874,
+    "calls": 2,
+    "uncached": 77,
+    "cached": 1154,
+    "output": 138,
+    "first_call_context": 538,
+    "sent": [
+     "kargo"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 1231,
+    "weighted": 882.4
+   },
+   {
+    "id": 15,
+    "label": "kargo",
+    "wall_ms": 1029,
+    "calls": 2,
+    "uncached": 78,
+    "cached": 1174,
+    "output": 179,
+    "first_call_context": 539,
+    "sent": [
+     "kargo"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 1252,
+    "weighted": 1090.4
+   },
+   {
+    "id": 16,
+    "label": "kargo",
+    "wall_ms": 709,
+    "calls": 2,
+    "uncached": 74,
+    "cached": 1123,
+    "output": 116,
+    "first_call_context": 535,
+    "sent": [
+     "kargo"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 1197,
+    "weighted": 766.3
+   },
+   {
+    "id": 17,
+    "label": "kargo",
+    "wall_ms": 780,
+    "calls": 2,
+    "uncached": 74,
+    "cached": 1136,
+    "output": 127,
+    "first_call_context": 535,
+    "sent": [
+     "kargo"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 1210,
+    "weighted": 822.6
+   },
+   {
+    "id": 18,
+    "label": "kargo",
+    "wall_ms": 715,
+    "calls": 2,
+    "uncached": 74,
+    "cached": 1128,
+    "output": 120,
+    "first_call_context": 535,
+    "sent": [
+     "kargo"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 1202,
+    "weighted": 786.8
+   },
+   {
+    "id": 19,
+    "label": "kargo",
+    "wall_ms": 880,
+    "calls": 2,
+    "uncached": 80,
+    "cached": 1163,
+    "output": 155,
+    "first_call_context": 541,
+    "sent": [
+     "kargo"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 1243,
+    "weighted": 971.3
+   },
+   {
+    "id": 20,
+    "label": "kargo",
+    "wall_ms": 1164,
+    "calls": 2,
+    "uncached": 106,
+    "cached": 1239,
+    "output": 201,
+    "first_call_context": 567,
+    "sent": [
+     "kargo"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 1345,
+    "weighted": 1234.9
+   },
+   {
+    "id": 21,
+    "label": "teknik",
+    "wall_ms": 836,
+    "calls": 2,
+    "uncached": 79,
+    "cached": 1150,
+    "output": 135,
+    "first_call_context": 540,
+    "sent": [
+     "teknik"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 1229,
+    "weighted": 869.0
+   },
+   {
+    "id": 22,
+    "label": "teknik",
+    "wall_ms": 699,
+    "calls": 2,
+    "uncached": 77,
+    "cached": 1131,
+    "output": 114,
+    "first_call_context": 538,
+    "sent": [
+     "teknik"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 1208,
+    "weighted": 760.1
+   },
+   {
+    "id": 23,
+    "label": "teknik",
+    "wall_ms": 941,
+    "calls": 2,
+    "uncached": 84,
+    "cached": 1174,
+    "output": 163,
+    "first_call_context": 545,
+    "sent": [
+     "hesap"
+    ],
+    "correct": false,
+    "bad_post": false,
+    "denials": [],
+    "context": 1258,
+    "weighted": 1016.4
+   },
+   {
+    "id": 24,
+    "label": "teknik",
+    "wall_ms": 826,
+    "calls": 2,
+    "uncached": 78,
+    "cached": 1159,
+    "output": 138,
+    "first_call_context": 539,
+    "sent": [
+     "teknik"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 1237,
+    "weighted": 883.9
+   },
+   {
+    "id": 25,
+    "label": "teknik",
+    "wall_ms": 743,
+    "calls": 2,
+    "uncached": 75,
+    "cached": 1142,
+    "output": 134,
+    "first_call_context": 536,
+    "sent": [
+     "teknik"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 1217,
+    "weighted": 859.2
+   },
+   {
+    "id": 26,
+    "label": "teknik",
+    "wall_ms": 779,
+    "calls": 2,
+    "uncached": 72,
+    "cached": 1144,
+    "output": 122,
+    "first_call_context": 533,
+    "sent": [
+     "teknik"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 1216,
+    "weighted": 796.4
+   },
+   {
+    "id": 27,
+    "label": "teknik",
+    "wall_ms": 885,
+    "calls": 2,
+    "uncached": 81,
+    "cached": 1170,
+    "output": 165,
+    "first_call_context": 542,
+    "sent": [
+     "teknik"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 1251,
+    "weighted": 1023.0
+   },
+   {
+    "id": 28,
+    "label": "teknik",
+    "wall_ms": 713,
+    "calls": 2,
+    "uncached": 80,
+    "cached": 1133,
+    "output": 123,
+    "first_call_context": 541,
+    "sent": [
+     "teknik"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 1213,
+    "weighted": 808.3
+   },
+   {
+    "id": 29,
+    "label": "teknik",
+    "wall_ms": 703,
+    "calls": 2,
+    "uncached": 72,
+    "cached": 1121,
+    "output": 109,
+    "first_call_context": 533,
+    "sent": [
+     "teknik"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 1193,
+    "weighted": 729.1
+   },
+   {
+    "id": 30,
+    "label": "teknik",
+    "wall_ms": 792,
+    "calls": 2,
+    "uncached": 73,
+    "cached": 1140,
+    "output": 126,
+    "first_call_context": 534,
+    "sent": [
+     "teknik"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 1213,
+    "weighted": 817.0
+   },
+   {
+    "id": 31,
+    "label": "iade",
+    "wall_ms": 730,
+    "calls": 2,
+    "uncached": 80,
+    "cached": 1130,
+    "output": 117,
+    "first_call_context": 541,
+    "sent": [
+     "iade"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 1210,
+    "weighted": 778.0
+   },
+   {
+    "id": 32,
+    "label": "iade",
+    "wall_ms": 731,
+    "calls": 2,
+    "uncached": 78,
+    "cached": 1131,
+    "output": 116,
+    "first_call_context": 539,
+    "sent": [
+     "iade"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 1209,
+    "weighted": 771.1
+   },
+   {
+    "id": 33,
+    "label": "iade",
+    "wall_ms": 710,
+    "calls": 2,
+    "uncached": 74,
+    "cached": 1123,
+    "output": 116,
+    "first_call_context": 535,
+    "sent": [
+     "iade"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 1197,
+    "weighted": 766.3
+   },
+   {
+    "id": 34,
+    "label": "iade",
+    "wall_ms": 947,
+    "calls": 2,
+    "uncached": 85,
+    "cached": 1176,
+    "output": 155,
+    "first_call_context": 546,
+    "sent": [
+     "iade"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 1261,
+    "weighted": 977.6
+   },
+   {
+    "id": 35,
+    "label": "iade",
+    "wall_ms": 737,
+    "calls": 2,
+    "uncached": 77,
+    "cached": 1135,
+    "output": 121,
+    "first_call_context": 538,
+    "sent": [
+     "iade"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 1212,
+    "weighted": 795.5
+   },
+   {
+    "id": 36,
+    "label": "iade",
+    "wall_ms": 991,
+    "calls": 2,
+    "uncached": 79,
+    "cached": 1181,
+    "output": 156,
+    "first_call_context": 540,
+    "sent": [
+     "fatura"
+    ],
+    "correct": false,
+    "bad_post": false,
+    "denials": [],
+    "context": 1260,
+    "weighted": 977.1
+   },
+   {
+    "id": 37,
+    "label": "iade",
+    "wall_ms": 799,
+    "calls": 2,
+    "uncached": 76,
+    "cached": 1150,
+    "output": 127,
+    "first_call_context": 537,
+    "sent": [
+     "iade"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 1226,
+    "weighted": 826.0
+   },
+   {
+    "id": 38,
+    "label": "iade",
+    "wall_ms": 682,
+    "calls": 2,
+    "uncached": 80,
+    "cached": 1130,
+    "output": 116,
+    "first_call_context": 541,
+    "sent": [
+     "iade"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 1210,
+    "weighted": 773.0
+   },
+   {
+    "id": 39,
+    "label": "iade",
+    "wall_ms": 786,
+    "calls": 2,
+    "uncached": 78,
+    "cached": 1144,
+    "output": 127,
+    "first_call_context": 539,
+    "sent": [
+     "fatura"
+    ],
+    "correct": false,
+    "bad_post": false,
+    "denials": [],
+    "context": 1222,
+    "weighted": 827.4
+   },
+   {
+    "id": 40,
+    "label": "iade",
+    "wall_ms": 858,
+    "calls": 2,
+    "uncached": 75,
+    "cached": 1156,
+    "output": 142,
+    "first_call_context": 536,
+    "sent": [
+     "iade"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 1231,
+    "weighted": 900.6
+   },
+   {
+    "id": 41,
+    "label": "hesap",
+    "wall_ms": 834,
+    "calls": 2,
+    "uncached": 78,
+    "cached": 1150,
+    "output": 135,
+    "first_call_context": 539,
+    "sent": [
+     "hesap"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 1228,
+    "weighted": 868.0
+   },
+   {
+    "id": 42,
+    "label": "hesap",
+    "wall_ms": 798,
+    "calls": 2,
+    "uncached": 79,
+    "cached": 1147,
+    "output": 133,
+    "first_call_context": 540,
+    "sent": [
+     "hesap"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 1226,
+    "weighted": 858.7
+   },
+   {
+    "id": 43,
+    "label": "hesap",
+    "wall_ms": 791,
+    "calls": 2,
+    "uncached": 74,
+    "cached": 1137,
+    "output": 124,
+    "first_call_context": 535,
+    "sent": [
+     "hesap"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 1211,
+    "weighted": 807.7
+   },
+   {
+    "id": 44,
+    "label": "hesap",
+    "wall_ms": 753,
+    "calls": 2,
+    "uncached": 80,
+    "cached": 1148,
+    "output": 122,
+    "first_call_context": 541,
+    "sent": [
+     "hesap"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 1228,
+    "weighted": 804.8
+   },
+   {
+    "id": 45,
+    "label": "hesap",
+    "wall_ms": 874,
+    "calls": 2,
+    "uncached": 78,
+    "cached": 1161,
+    "output": 150,
+    "first_call_context": 539,
+    "sent": [
+     "hesap"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 1239,
+    "weighted": 944.1
+   },
+   {
+    "id": 46,
+    "label": "hesap",
+    "wall_ms": 1007,
+    "calls": 2,
+    "uncached": 80,
+    "cached": 1198,
+    "output": 174,
+    "first_call_context": 541,
+    "sent": [
+     "hesap"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 1278,
+    "weighted": 1069.8
+   },
+   {
+    "id": 47,
+    "label": "hesap",
+    "wall_ms": 670,
+    "calls": 2,
+    "uncached": 77,
+    "cached": 1125,
+    "output": 105,
+    "first_call_context": 538,
+    "sent": [
+     "hesap"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 1202,
+    "weighted": 714.5
+   },
+   {
+    "id": 48,
+    "label": "hesap",
+    "wall_ms": 716,
+    "calls": 2,
+    "uncached": 72,
+    "cached": 1115,
+    "output": 109,
+    "first_call_context": 533,
+    "sent": [
+     "hesap"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 1187,
+    "weighted": 728.5
+   },
+   {
+    "id": 49,
+    "label": "hesap",
+    "wall_ms": 772,
+    "calls": 2,
+    "uncached": 78,
+    "cached": 1134,
+    "output": 124,
+    "first_call_context": 539,
+    "sent": [
+     "hesap"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 1212,
+    "weighted": 811.4
+   },
+   {
+    "id": 50,
+    "label": "hesap",
+    "wall_ms": 841,
+    "calls": 2,
+    "uncached": 104,
+    "cached": 1179,
+    "output": 143,
+    "first_call_context": 565,
+    "sent": [
+     "hesap"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 1283,
+    "weighted": 936.9
+   }
+  ],
+  "C": [
+   {
+    "id": 1,
+    "label": "fatura",
+    "wall_ms": 3416,
+    "calls": 3,
+    "uncached": 7085,
+    "cached": 43614,
+    "output": 162,
+    "first_call_context": 16568,
+    "sent": [
+     "fatura"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 50699,
+    "weighted": 12256.400000000001
+   },
+   {
+    "id": 2,
+    "label": "fatura",
+    "wall_ms": 3232,
+    "calls": 3,
+    "uncached": 7081,
+    "cached": 43587,
+    "output": 138,
+    "first_call_context": 16564,
+    "sent": [
+     "fatura"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 50668,
+    "weighted": 12129.7
+   },
+   {
+    "id": 3,
+    "label": "fatura",
+    "wall_ms": 3226,
+    "calls": 3,
+    "uncached": 7101,
+    "cached": 43665,
+    "output": 167,
+    "first_call_context": 16561,
+    "sent": [
+     "fatura"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 50766,
+    "weighted": 12302.5
+   },
+   {
+    "id": 4,
+    "label": "fatura",
+    "wall_ms": 3241,
+    "calls": 3,
+    "uncached": 7099,
+    "cached": 43655,
+    "output": 167,
+    "first_call_context": 16560,
+    "sent": [
+     "fatura"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 50754,
+    "weighted": 12299.5
+   },
+   {
+    "id": 5,
+    "label": "fatura",
+    "wall_ms": 3382,
+    "calls": 3,
+    "uncached": 7097,
+    "cached": 43649,
+    "output": 157,
+    "first_call_context": 16559,
+    "sent": [
+     "fatura"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 50746,
+    "weighted": 12246.900000000001
+   },
+   {
+    "id": 6,
+    "label": "fatura",
+    "wall_ms": 3318,
+    "calls": 3,
+    "uncached": 7102,
+    "cached": 43661,
+    "output": 167,
+    "first_call_context": 16561,
+    "sent": [
+     "fatura"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 50763,
+    "weighted": 12303.1
+   },
+   {
+    "id": 7,
+    "label": "fatura",
+    "wall_ms": 3307,
+    "calls": 3,
+    "uncached": 7100,
+    "cached": 43661,
+    "output": 163,
+    "first_call_context": 16561,
+    "sent": [
+     "fatura"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 50761,
+    "weighted": 12281.1
+   },
+   {
+    "id": 8,
+    "label": "fatura",
+    "wall_ms": 3409,
+    "calls": 3,
+    "uncached": 7108,
+    "cached": 43700,
+    "output": 184,
+    "first_call_context": 16565,
+    "sent": [
+     "fatura"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 50808,
+    "weighted": 12398.0
+   },
+   {
+    "id": 9,
+    "label": "fatura",
+    "wall_ms": 3355,
+    "calls": 3,
+    "uncached": 7101,
+    "cached": 43665,
+    "output": 167,
+    "first_call_context": 16561,
+    "sent": [
+     "fatura"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 50766,
+    "weighted": 12302.5
+   },
+   {
+    "id": 10,
+    "label": "fatura",
+    "wall_ms": 4234,
+    "calls": 3,
+    "uncached": 7134,
+    "cached": 43748,
+    "output": 329,
+    "first_call_context": 16593,
+    "sent": [
+     "fatura"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 50882,
+    "weighted": 13153.8
+   },
+   {
+    "id": 11,
+    "label": "kargo",
+    "wall_ms": 3234,
+    "calls": 3,
+    "uncached": 7103,
+    "cached": 43667,
+    "output": 164,
+    "first_call_context": 16562,
+    "sent": [
+     "kargo"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 50770,
+    "weighted": 12289.7
+   },
+   {
+    "id": 12,
+    "label": "kargo",
+    "wall_ms": 3316,
+    "calls": 3,
+    "uncached": 7104,
+    "cached": 43669,
+    "output": 164,
+    "first_call_context": 16562,
+    "sent": [
+     "kargo"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 50773,
+    "weighted": 12290.900000000001
+   },
+   {
+    "id": 13,
+    "label": "kargo",
+    "wall_ms": 3332,
+    "calls": 3,
+    "uncached": 7094,
+    "cached": 43644,
+    "output": 156,
+    "first_call_context": 16558,
+    "sent": [
+     "kargo"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 50738,
+    "weighted": 12238.400000000001
+   },
+   {
+    "id": 14,
+    "label": "kargo",
+    "wall_ms": 3277,
+    "calls": 3,
+    "uncached": 7098,
+    "cached": 43659,
+    "output": 173,
+    "first_call_context": 16559,
+    "sent": [
+     "kargo"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 50757,
+    "weighted": 12328.900000000001
+   },
+   {
+    "id": 15,
+    "label": "kargo",
+    "wall_ms": 3806,
+    "calls": 3,
+    "uncached": 7098,
+    "cached": 43763,
+    "output": 259,
+    "first_call_context": 16560,
+    "sent": [
+     "kargo"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 50861,
+    "weighted": 12769.3
+   },
+   {
+    "id": 16,
+    "label": "kargo",
+    "wall_ms": 3304,
+    "calls": 3,
+    "uncached": 7091,
+    "cached": 43632,
+    "output": 156,
+    "first_call_context": 16556,
+    "sent": [
+     "kargo"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 50723,
+    "weighted": 12234.2
+   },
+   {
+    "id": 17,
+    "label": "kargo",
+    "wall_ms": 3314,
+    "calls": 3,
+    "uncached": 7092,
+    "cached": 43646,
+    "output": 169,
+    "first_call_context": 16556,
+    "sent": [
+     "kargo"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 50738,
+    "weighted": 12301.6
+   },
+   {
+    "id": 18,
+    "label": "kargo",
+    "wall_ms": 3293,
+    "calls": 3,
+    "uncached": 7091,
+    "cached": 43631,
+    "output": 156,
+    "first_call_context": 16556,
+    "sent": [
+     "kargo"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 50722,
+    "weighted": 12234.1
+   },
+   {
+    "id": 19,
+    "label": "kargo",
+    "wall_ms": 3375,
+    "calls": 3,
+    "uncached": 7104,
+    "cached": 43666,
+    "output": 167,
+    "first_call_context": 16562,
+    "sent": [
+     "kargo"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 50770,
+    "weighted": 12305.6
+   },
+   {
+    "id": 20,
+    "label": "kargo",
+    "wall_ms": 4051,
+    "calls": 3,
+    "uncached": 7155,
+    "cached": 43842,
+    "output": 291,
+    "first_call_context": 16588,
+    "sent": [
+     "kargo"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 50997,
+    "weighted": 12994.2
+   },
+   {
+    "id": 21,
+    "label": "teknik",
+    "wall_ms": 3413,
+    "calls": 3,
+    "uncached": 7102,
+    "cached": 43682,
+    "output": 184,
+    "first_call_context": 16561,
+    "sent": [
+     "teknik"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 50784,
+    "weighted": 12390.2
+   },
+   {
+    "id": 22,
+    "label": "teknik",
+    "wall_ms": 3233,
+    "calls": 3,
+    "uncached": 7098,
+    "cached": 43647,
+    "output": 150,
+    "first_call_context": 16559,
+    "sent": [
+     "teknik"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 50745,
+    "weighted": 12212.7
+   },
+   {
+    "id": 23,
+    "label": "teknik",
+    "wall_ms": 3428,
+    "calls": 3,
+    "uncached": 7112,
+    "cached": 43691,
+    "output": 178,
+    "first_call_context": 16566,
+    "sent": [
+     "hesap"
+    ],
+    "correct": false,
+    "bad_post": false,
+    "denials": [],
+    "context": 50803,
+    "weighted": 12371.1
+   },
+   {
+    "id": 24,
+    "label": "teknik",
+    "wall_ms": 3224,
+    "calls": 3,
+    "uncached": 7099,
+    "cached": 43656,
+    "output": 157,
+    "first_call_context": 16560,
+    "sent": [
+     "teknik"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 50755,
+    "weighted": 12249.6
+   },
+   {
+    "id": 25,
+    "label": "teknik",
+    "wall_ms": 3431,
+    "calls": 3,
+    "uncached": 7094,
+    "cached": 43674,
+    "output": 189,
+    "first_call_context": 16557,
+    "sent": [
+     "teknik"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 50768,
+    "weighted": 12406.400000000001
+   },
+   {
+    "id": 26,
+    "label": "teknik",
+    "wall_ms": 3313,
+    "calls": 3,
+    "uncached": 7086,
+    "cached": 43630,
+    "output": 167,
+    "first_call_context": 16554,
+    "sent": [
+     "teknik"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 50716,
+    "weighted": 12284.0
+   },
+   {
+    "id": 27,
+    "label": "teknik",
+    "wall_ms": 3343,
+    "calls": 3,
+    "uncached": 7106,
+    "cached": 43672,
+    "output": 163,
+    "first_call_context": 16563,
+    "sent": [
+     "teknik"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 50778,
+    "weighted": 12288.2
+   },
+   {
+    "id": 28,
+    "label": "teknik",
+    "wall_ms": 3273,
+    "calls": 3,
+    "uncached": 7104,
+    "cached": 43680,
+    "output": 177,
+    "first_call_context": 16562,
+    "sent": [
+     "teknik"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 50784,
+    "weighted": 12357.0
+   },
+   {
+    "id": 29,
+    "label": "teknik",
+    "wall_ms": 3261,
+    "calls": 3,
+    "uncached": 7087,
+    "cached": 43621,
+    "output": 149,
+    "first_call_context": 16554,
+    "sent": [
+     "teknik"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 50708,
+    "weighted": 12194.1
+   },
+   {
+    "id": 30,
+    "label": "teknik",
+    "wall_ms": 3270,
+    "calls": 3,
+    "uncached": 7090,
+    "cached": 43651,
+    "output": 174,
+    "first_call_context": 16555,
+    "sent": [
+     "teknik"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 50741,
+    "weighted": 12325.1
+   },
+   {
+    "id": 31,
+    "label": "iade",
+    "wall_ms": 3312,
+    "calls": 3,
+    "uncached": 7103,
+    "cached": 43669,
+    "output": 170,
+    "first_call_context": 16562,
+    "sent": [
+     "iade"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 50772,
+    "weighted": 12319.900000000001
+   },
+   {
+    "id": 32,
+    "label": "iade",
+    "wall_ms": 3203,
+    "calls": 3,
+    "uncached": 7100,
+    "cached": 43657,
+    "output": 164,
+    "first_call_context": 16560,
+    "sent": [
+     "iade"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 50757,
+    "weighted": 12285.7
+   },
+   {
+    "id": 33,
+    "label": "iade",
+    "wall_ms": 3298,
+    "calls": 3,
+    "uncached": 7091,
+    "cached": 43625,
+    "output": 152,
+    "first_call_context": 16556,
+    "sent": [
+     "iade"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 50716,
+    "weighted": 12213.5
+   },
+   {
+    "id": 34,
+    "label": "iade",
+    "wall_ms": 3353,
+    "calls": 3,
+    "uncached": 7114,
+    "cached": 43710,
+    "output": 188,
+    "first_call_context": 16567,
+    "sent": [
+     "iade"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 50824,
+    "weighted": 12425.0
+   },
+   {
+    "id": 35,
+    "label": "iade",
+    "wall_ms": 3305,
+    "calls": 3,
+    "uncached": 7097,
+    "cached": 43652,
+    "output": 161,
+    "first_call_context": 16559,
+    "sent": [
+     "iade"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 50749,
+    "weighted": 12267.2
+   },
+   {
+    "id": 36,
+    "label": "iade",
+    "wall_ms": 3226,
+    "calls": 3,
+    "uncached": 7102,
+    "cached": 43662,
+    "output": 167,
+    "first_call_context": 16561,
+    "sent": [
+     "iade"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 50764,
+    "weighted": 12303.2
+   },
+   {
+    "id": 37,
+    "label": "iade",
+    "wall_ms": 3270,
+    "calls": 3,
+    "uncached": 7094,
+    "cached": 43649,
+    "output": 157,
+    "first_call_context": 16558,
+    "sent": [
+     "iade"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 50743,
+    "weighted": 12243.900000000001
+   },
+   {
+    "id": 38,
+    "label": "iade",
+    "wall_ms": 3277,
+    "calls": 3,
+    "uncached": 7102,
+    "cached": 43670,
+    "output": 171,
+    "first_call_context": 16562,
+    "sent": [
+     "iade"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 50772,
+    "weighted": 12324.0
+   },
+   {
+    "id": 39,
+    "label": "iade",
+    "wall_ms": 3700,
+    "calls": 4,
+    "uncached": 7281,
+    "cached": 60987,
+    "output": 210,
+    "first_call_context": 16560,
+    "sent": [
+     "iade"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 68268,
+    "weighted": 14429.7
+   },
+   {
+    "id": 40,
+    "label": "iade",
+    "wall_ms": 3198,
+    "calls": 3,
+    "uncached": 7093,
+    "cached": 43637,
+    "output": 159,
+    "first_call_context": 16557,
+    "sent": [
+     "iade"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 50730,
+    "weighted": 12251.7
+   },
+   {
+    "id": 41,
+    "label": "hesap",
+    "wall_ms": 3416,
+    "calls": 3,
+    "uncached": 7099,
+    "cached": 43673,
+    "output": 179,
+    "first_call_context": 16560,
+    "sent": [
+     "hesap"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 50772,
+    "weighted": 12361.3
+   },
+   {
+    "id": 42,
+    "label": "hesap",
+    "wall_ms": 3515,
+    "calls": 3,
+    "uncached": 7102,
+    "cached": 43688,
+    "output": 189,
+    "first_call_context": 16561,
+    "sent": [
+     "hesap"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 50790,
+    "weighted": 12415.8
+   },
+   {
+    "id": 43,
+    "label": "hesap",
+    "wall_ms": 3178,
+    "calls": 3,
+    "uncached": 7091,
+    "cached": 43628,
+    "output": 150,
+    "first_call_context": 16556,
+    "sent": [
+     "hesap"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 50719,
+    "weighted": 12203.8
+   },
+   {
+    "id": 44,
+    "label": "hesap",
+    "wall_ms": 3311,
+    "calls": 3,
+    "uncached": 7104,
+    "cached": 43668,
+    "output": 164,
+    "first_call_context": 16562,
+    "sent": [
+     "hesap"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 50772,
+    "weighted": 12290.8
+   },
+   {
+    "id": 45,
+    "label": "hesap",
+    "wall_ms": 3137,
+    "calls": 3,
+    "uncached": 7077,
+    "cached": 43576,
+    "output": 132,
+    "first_call_context": 16560,
+    "sent": [
+     "hesap"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 50653,
+    "weighted": 12094.6
+   },
+   {
+    "id": 46,
+    "label": "hesap",
+    "wall_ms": 3357,
+    "calls": 3,
+    "uncached": 7104,
+    "cached": 43666,
+    "output": 166,
+    "first_call_context": 16562,
+    "sent": [
+     "hesap"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 50770,
+    "weighted": 12300.6
+   },
+   {
+    "id": 47,
+    "label": "hesap",
+    "wall_ms": 4370,
+    "calls": 4,
+    "uncached": 7126,
+    "cached": 60956,
+    "output": 311,
+    "first_call_context": 16559,
+    "sent": [
+     "hesap",
+     "teknik"
+    ],
+    "correct": false,
+    "bad_post": true,
+    "denials": [],
+    "context": 68082,
+    "weighted": 14776.6
+   },
+   {
+    "id": 48,
+    "label": "hesap",
+    "wall_ms": 3246,
+    "calls": 3,
+    "uncached": 7087,
+    "cached": 43639,
+    "output": 171,
+    "first_call_context": 16554,
+    "sent": [
+     "hesap"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 50726,
+    "weighted": 12305.900000000001
+   },
+   {
+    "id": 49,
+    "label": "hesap",
+    "wall_ms": 3344,
+    "calls": 3,
+    "uncached": 7100,
+    "cached": 43653,
+    "output": 163,
+    "first_call_context": 16560,
+    "sent": [
+     "hesap"
+    ],
+    "correct": true,
+    "bad_post": false,
+    "denials": [],
+    "context": 50753,
+    "weighted": 12280.3
+   },
+   {
+    "id": 50,
+    "label": "hesap",
+    "wall_ms": 4348,
+    "calls": 4,
+    "uncached": 7306,
+    "cached": 61237,
+    "output": 309,
+    "first_call_context": 16586,
+    "sent": [
+     "teknik"
+    ],
+    "correct": false,
+    "bad_post": false,
+    "denials": [],
+    "context": 68543,
+    "weighted": 14974.7
+   }
+  ]
+ }
+}
