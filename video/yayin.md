@@ -29,6 +29,8 @@ Sonuç: üçü de 50 şikayetin 46-48'ini doğru yönlendirdi. Skill'li genel ag
 Ölçüm notu: üçü de aynı yerel modelle (Qwen4-35B-A3B, llama.cpp) koştu; Claude Code da o modele bağlandı.
 Token ve tur sayıları mimariden gelir, süreler benim ekran kartıma özel.
 
+Kod, loglar ve sonuçlar: https://github.com/er3n/agent-vs-skill
+
 00:00 Viral iddia
 00:30 Konuşma gerçekte ne dedi
 01:30 Agent ne, skill ne

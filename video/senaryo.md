@@ -128,7 +128,7 @@ C-47: iki istek, hesap ve teknik.
 > Bilgiyi dosyaya koymak neredeyse her zaman iyi fikir.
 > Hangi dosyanın okunacağını modele seçtirmek ise sadece ne geleceğini bilmediğinde mantıklı.
 > Kodlama agent'ı böyle bir iş, şikayet hattı değil.
-> Kodu ve ölçüm loglarını açıklamaya koydum, kendin koş.
+> Kodu ve ölçüm loglarını açıklamaya koydum, kendin koş: github.com/er3n/agent-vs-skill
 
 ---
 
