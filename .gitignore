@@ -3,3 +3,9 @@ __pycache__/
 logs_servers*.txt
 run_output.txt
 logs/last_error_*
+video/build/out/
+video/build/audio/
+video/build/.chrome/
+video/build/*.wav
+video/build/sheet*.png
+video/build/tts_run.log

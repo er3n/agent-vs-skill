@@ -11,6 +11,11 @@ Yedek: Claude "Agentlar Öldü" DEMEDİ (Ölçtüm)
 - Solda "AGENT" yazılı bir kutu, üstünde kırmızı çarpı; çarpının üstü karalanmış (yani öldü demedi).
 - Arka plan koyu, yazılar sarı/beyaz; yüzün varsa sağda şaşkın değil, "hadi bakalım" ifadesi.
 
+## YouTube yükleme notları
+- "Değiştirilmiş veya sentetik içerik" kutusunu işaretle: sunucu (yüz ve ses) yapay zekayla üretildi, gerçek bir kişi değil.
+- Altyazı: `video/build/out/video.srt` dosyasını Türkçe altyazı olarak yükle.
+- Thumbnail: `video/build/out/thumbnail.png`.
+
 ## Açıklama
 
 Son bir haftada "Anthropic agentları öldürdü" diyen bir video dalgası çıktı. Hepsi 2025 sonundaki tek bir
@@ -30,6 +35,8 @@ Sonuç: üçü de 50 şikayetin 46-48'ini doğru yönlendirdi. Skill'li genel ag
 Token ve tur sayıları mimariden gelir, süreler benim ekran kartıma özel.
 
 Kod, loglar ve sonuçlar: https://github.com/er3n/agent-vs-skill
+
+Sunucu, ses ve müzik yapay zekayla üretildi (MiniMax H3, Chatterbox, ACE-Step); ölçümler gerçek.
 
 00:00 Viral iddia
 00:30 Konuşma gerçekte ne dedi

@@ -1,0 +1,10 @@
+Create a YouTube thumbnail, 16:9, 1920x1080, and save it as thumbnail.png in the current directory.
+
+Use the man in the attached image as the person (same face, hair, stubble, dark grey t-shirt). Place him on the right third of the frame, chest up, facing the viewer with a skeptical raised eyebrow and a slight smirk, lit with the same purple and warm yellow studio light.
+
+On the left two thirds, on a dark near-black background with a subtle purple glow, very large bold text in Turkish, perfectly spelled, exactly these lines:
+Line 1, huge, bright yellow (#FFD23F), heavy sans-serif with a thin black outline: 278x
+Line 2, large, white, bold: TOKEN
+Line 3, smaller, white with a red (#FF5F5F) highlight box behind it: AGENT ÖLDÜ MÜ?
+
+Between the text and the man, a small red "X" crossed over the word AGENT drawn in a simple sticker style is NOT needed; keep the layout clean with just the three text lines. High contrast, readable at small size, no other text, no logos, no watermarks.
