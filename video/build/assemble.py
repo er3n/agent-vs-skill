@@ -75,6 +75,7 @@ ap.add_argument("--open", required=True)
 ap.add_argument("--close", required=True)
 ap.add_argument("--music")
 ap.add_argument("--music-volume", type=float, default=0.07)
+ap.add_argument("--anim", action="store_true", help="use clips already rendered by render_anim.py")
 args = ap.parse_args()
 
 timeline = []  # (clip path, duration, subtitle text, speech start offset, speech length)
@@ -89,7 +90,8 @@ for n, (vid, text) in enumerate(SEGMENTS):
     a = sf.info(str(wav)).duration
     d = LEAD + a + TAIL
     p = CLIPS / f"{n + 1:03d}_{vid}.mp4"
-    slide_clip(HERE / "frames" / f"{vid}.png", wav, p, d)
+    if not args.anim:
+        slide_clip(HERE / "frames" / f"{vid}.png", wav, p, d)
     timeline.append((p, dur(p), text, LEAD, a))
     print(f"{vid} {d:.1f}s", flush=True)
 
@@ -97,7 +99,8 @@ p = CLIPS / "900_close.mp4"
 presenter_clip(args.close, p)
 timeline.append((p, dur(p), CLOSE_TEXT, 0.2, dur(p) - 0.8))
 p = CLIPS / "999_endcard.mp4"
-slide_clip(HERE / "frames" / "close_repo.png", None, p, 5.0)
+if not args.anim:
+    slide_clip(HERE / "frames" / "close_repo.png", None, p, 5.0)
 timeline.append((p, 5.0, "", 0, 0))
 
 (CLIPS / "list.txt").write_text("".join(f"file '{c[0].name}'\n" for c in timeline), encoding="utf-8")
