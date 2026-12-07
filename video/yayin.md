@@ -14,7 +14,7 @@ Yedek: Claude "Agentlar Öldü" DEMEDİ (Ölçtüm)
 ## YouTube yükleme notları
 - "Değiştirilmiş veya sentetik içerik" kutusunu işaretle: sunucu (yüz ve ses) yapay zekayla üretildi, gerçek bir kişi değil.
 - Altyazı: `video/build/out/video.srt` dosyasını Türkçe altyazı olarak yükle.
-- Thumbnail: `video/build/out/thumbnail.png`.
+- Thumbnail: `video/build/out/thumbnail.png` (YouTube 2 MB sınırı: 1280x720 JPG'ye çevir; özel küçük resim için kanalda telefon doğrulaması gerekir).
 
 ## Açıklama
 
@@ -39,12 +39,13 @@ Kod, loglar ve sonuçlar: https://github.com/er3n/agent-vs-skill
 Sunucu, ses ve müzik yapay zekayla üretildi (MiniMax H3, Chatterbox, ACE-Step); ölçümler gerçek.
 
 00:00 Viral iddia
-00:30 Konuşma gerçekte ne dedi
-01:30 Agent ne, skill ne
-03:00 Yarış: A, B, C
-06:00 Skill'in gizli turu
-07:30 Prompt injection
-08:15 Hacim hesabı
-09:00 Sonuç
+00:53 Konuşma gerçekte ne dedi
+01:43 Agent ne, skill ne
+03:12 Yarış: A, B, C
+04:45 Sonuçlar
+05:49 Skill'in gizli turu
+06:50 Prompt injection
+07:55 Hacim hesabı
+08:24 Sonuç
 
 #claude #aiagent #skills #anthropic #yapayzeka
