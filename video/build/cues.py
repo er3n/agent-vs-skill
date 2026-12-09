@@ -1,6 +1,7 @@
 """Sentence start times per segment, from the 0.28 s gaps tts.py puts between sentences.
 Writes audio/cues.json: {id: {"dur": seconds, "s": [start of each sentence]}} (times relative to the wav)."""
 import json
+import os
 import re
 import subprocess
 import sys
@@ -10,7 +11,12 @@ import soundfile as sf
 
 HERE = Path(__file__).parent
 sys.path.insert(0, str(HERE))
-from scenes import SEGMENTS
+LANG = os.environ.get("VLANG", "tr")
+if LANG == "en":
+    from scenes_en import SEGMENTS
+else:
+    from scenes import SEGMENTS
+AUDIO = HERE / ("audio_en" if LANG == "en" else "audio")
 
 
 def sentences(t):  # same split as tts.py
@@ -26,7 +32,7 @@ def sentences(t):  # same split as tts.py
 
 cues = {}
 for n, (vid, text) in enumerate(SEGMENTS):
-    wav = HERE / "audio" / f"{n:02d}_{vid}.wav"
+    wav = AUDIO / f"{n:02d}_{vid}.wav"
     dur = sf.info(str(wav)).duration
     sents = sentences(text)
     log = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(wav), "-af", "silencedetect=n=-40dB:d=0.22", "-f", "null", "-"],
@@ -55,4 +61,4 @@ for n, (vid, text) in enumerate(SEGMENTS):
         how = "chars"
     cues[vid] = {"dur": round(dur, 3), "s": [round(x, 2) for x in s_times], "text": sents}
     print(f"{vid:16s} {dur:5.1f}s {how:7s} {[round(x,1) for x in s_times]}")
-(HERE / "audio" / "cues.json").write_text(json.dumps(cues, ensure_ascii=False, indent=1), encoding="utf-8")
+(AUDIO / "cues.json").write_text(json.dumps(cues, ensure_ascii=False, indent=1), encoding="utf-8")

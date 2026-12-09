@@ -9,3 +9,6 @@ video/build/.chrome/
 video/build/*.wav
 video/build/sheet*.png
 video/build/tts_run.log
+video/build/out_en/
+video/build/audio_en/
+video/build/*_en.log

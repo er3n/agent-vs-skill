@@ -4,6 +4,7 @@ C:\\work\\tools\\tts-venv\\Scripts\\python.exe tts.py --ref voice_ref.wav [--onl
 Writes audio/<nn>_<id>.wav per segment and audio/check.json (Whisper transcript and similarity per sentence).
 """
 import argparse
+import os
 import difflib
 import json
 import re
@@ -16,7 +17,11 @@ import torch
 
 HERE = Path(__file__).parent
 sys.path.insert(0, str(HERE))
-from scenes import SEGMENTS
+LANG = os.environ.get("VLANG", "tr")  # VLANG=en: English model, scenes_en.py, audio_en/
+if LANG == "en":
+    from scenes_en import SEGMENTS
+else:
+    from scenes import SEGMENTS
 
 # English terms respelled the way a Turkish speaker says them; suffix apostrophes dropped.
 RESPELL = [
@@ -31,6 +36,8 @@ RESPELL = [
 
 
 def respell(t):
+    if LANG == "en":
+        return t
     for a, b in RESPELL:
         t = re.sub(a, b, t, flags=re.IGNORECASE)
     return t.replace("'", "")
@@ -62,12 +69,13 @@ ap.add_argument("--tries", type=int, default=3)
 args = ap.parse_args()
 
 from chatterbox.mtl_tts import ChatterboxMultilingualTTS
+from chatterbox.tts import ChatterboxTTS
 from transformers import pipeline
 
-tts = ChatterboxMultilingualTTS.from_pretrained(device="cuda")
+tts = ChatterboxTTS.from_pretrained(device="cuda") if LANG == "en" else ChatterboxMultilingualTTS.from_pretrained(device="cuda")
 asr = pipeline("automatic-speech-recognition", model="openai/whisper-large-v3-turbo", device="cuda", torch_dtype=torch.float16)
 SR = tts.sr
-OUT = HERE / "audio"
+OUT = HERE / ("audio_en" if LANG == "en" else "audio")
 OUT.mkdir(exist_ok=True)
 check_path = OUT / "check.json"
 check = json.loads(check_path.read_text(encoding="utf-8")) if check_path.exists() else {}
@@ -81,10 +89,11 @@ for n, (vid, text) in enumerate(SEGMENTS):
         best = None
         for t in range(args.tries):
             torch.manual_seed(args.seed + 100 * t + i)
-            wav = tts.generate(respell(s), language_id="tr", audio_prompt_path=args.ref,
+            kw = {} if LANG == "en" else {"language_id": "tr"}
+            wav = tts.generate(respell(s), audio_prompt_path=args.ref, **kw,
                                exaggeration=args.exaggeration, cfg_weight=args.cfg).squeeze(0).cpu().numpy()
             heard = asr({"raw": wav.astype(np.float32), "sampling_rate": SR},
-                        generate_kwargs={"language": "turkish", "task": "transcribe"})["text"].strip()
+                        generate_kwargs={"language": "english" if LANG == "en" else "turkish", "task": "transcribe"})["text"].strip()
             ratio = difflib.SequenceMatcher(None, norm(respell(s)), norm(heard)).ratio()
             if best is None or ratio > best[0]:
                 best = (ratio, wav, heard)

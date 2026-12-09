@@ -4,6 +4,7 @@ python assemble.py --open <clip.mp4> --close <clip.mp4> [--music <bed.flac>]
 Output: out/video.mp4, out/video.srt
 """
 import argparse
+import os
 import re
 import subprocess
 import sys
@@ -13,15 +14,23 @@ import soundfile as sf
 
 HERE = Path(__file__).parent
 sys.path.insert(0, str(HERE))
-from scenes import SEGMENTS
+LANG = os.environ.get("VLANG", "tr")  # VLANG=en: scenes_en.py, audio_en/, out_en/
+if LANG == "en":
+    from scenes_en import SEGMENTS
+else:
+    from scenes import SEGMENTS
+AUDIO = HERE / ("audio_en" if LANG == "en" else "audio")
 
-OUT = HERE / "out"
+OUT = HERE / ("out_en" if LANG == "en" else "out")
 CLIPS = OUT / "clips"
 CLIPS.mkdir(parents=True, exist_ok=True)
 FPS = 30
 LEAD, TAIL = 0.15, 0.45
 OPEN_TEXT = "Anthropic agentları öldürdü mü? Herkes öyle diyor. Ben konuşmadım, ölçtüm."
 CLOSE_TEXT = "Kodu ve bütün logları açıklamaya koydum. Kendin koş, sonucu yorumlara yaz. Görüşürüz."
+if LANG == "en":
+    OPEN_TEXT = "Did Anthropic kill agents? Everyone says so. I didn't just talk about it, I measured it."
+    CLOSE_TEXT = "The code and all the logs are in the description. Run it yourself, and post your results in the comments. See you."
 SKIP_NARRATION = {"close_repo"}  # the presenter says it
 
 
@@ -86,7 +95,7 @@ timeline.append((p, dur(p), OPEN_TEXT, 0.2, dur(p) - 0.6))
 for n, (vid, text) in enumerate(SEGMENTS):
     if vid in SKIP_NARRATION:
         continue
-    wav = HERE / "audio" / f"{n:02d}_{vid}.wav"
+    wav = AUDIO / f"{n:02d}_{vid}.wav"
     a = sf.info(str(wav)).duration
     d = LEAD + a + TAIL
     p = CLIPS / f"{n + 1:03d}_{vid}.mp4"

@@ -4,6 +4,7 @@ python render_anim.py [--only id ...] [--workers 4] [--preview id t1 t2 ...]   (
 """
 import argparse
 import json
+import os
 import subprocess
 import sys
 from concurrent.futures import ProcessPoolExecutor
@@ -11,11 +12,18 @@ from pathlib import Path
 
 HERE = Path(__file__).parent
 sys.path.insert(0, str(HERE))
-from scenes import SEGMENTS
+LANG = os.environ.get("VLANG", "tr")  # VLANG=en: scenes_en.py, audio_en/, anim_en.html, out_en/
+if LANG == "en":
+    from scenes_en import SEGMENTS
+else:
+    from scenes import SEGMENTS
+AUDIO = HERE / ("audio_en" if LANG == "en" else "audio")
+OUTD = HERE / ("out_en" if LANG == "en" else "out")
+PAGE = "anim_en.html" if LANG == "en" else "anim.html"
 
 FPS, LEAD, TAIL = 30, 0.15, 0.45
-CLIPS = HERE / "out" / "clips"
-CUES = json.loads((HERE / "audio" / "cues.json").read_text(encoding="utf-8"))
+CLIPS = OUTD / "clips"
+CUES = json.loads((AUDIO / "cues.json").read_text(encoding="utf-8"))
 SKIP_NARRATION = {"close_repo"}
 
 
@@ -27,7 +35,7 @@ def jobs():
         c = CUES[vid]
         d = LEAD + c["dur"] + TAIL
         out.append({"vid": vid, "n": n, "d": d, "T": T, "cues": [round(x + LEAD, 2) for x in c["s"]],
-                    "wav": str(HERE / "audio" / f"{n:02d}_{vid}.wav"), "dst": str(CLIPS / f"{n + 1:03d}_{vid}.mp4")})
+                    "wav": str(AUDIO / f"{n:02d}_{vid}.wav"), "dst": str(CLIPS / f"{n + 1:03d}_{vid}.mp4")})
         T += d
     out.append({"vid": "close_repo", "n": 999, "d": 5.0, "T": T + 8, "cues": [0], "wav": None,
                 "dst": str(CLIPS / "999_endcard.mp4")})
@@ -35,7 +43,7 @@ def jobs():
 
 
 def url(j, t=0):
-    return (HERE / "anim.html").as_uri() + f"?id={j['vid']}&s={','.join(map(str, j['cues']))}&T={j['T']:.2f}&t={t}"
+    return (HERE / PAGE).as_uri() + f"?id={j['vid']}&s={','.join(map(str, j['cues']))}&T={j['T']:.2f}&t={t}"
 
 
 def render(j):
@@ -68,7 +76,7 @@ def render(j):
 def preview(vid, times):
     from playwright.sync_api import sync_playwright
     j = next(x for x in jobs() if x["vid"] == vid)
-    out = HERE / "out" / "preview"
+    out = OUTD / "preview"
     out.mkdir(parents=True, exist_ok=True)
     with sync_playwright() as p:
         b = p.chromium.launch(channel="chrome")
